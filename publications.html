@@ -404,7 +404,8 @@
         for (const paper of papers) {
           const text = `${paper.dataset.search} ${paper.textContent}`.toLowerCase();
           const areas = paper.dataset.area.split(' ');
-          const matches = (!query || text.includes(query)) && (selectedArea === 'all' || areas.includes(selectedArea));
+          const terms = query.split(/\s+/).filter(Boolean);
+          const matches = terms.every(term => text.includes(term)) && (selectedArea === 'all' || areas.includes(selectedArea));
           paper.hidden = !matches;
           if (matches) visible++;
         }
@@ -412,7 +413,9 @@
         empty.hidden = visible !== 0;
       };
       search.addEventListener('input', update);
-      area.addEventListener('change', update);
+        search.addEventListener('keydown', event => { if (event.key === 'Enter') { event.preventDefault(); update(); } });
+        area.addEventListener('change', update);
+        area.addEventListener('input', update);
     })();
   </script>
 </body>
