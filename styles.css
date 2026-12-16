@@ -76,6 +76,7 @@ h2 { font: 500 clamp(2.6rem, 5vw, 4.6rem)/1.08 var(--serif); letter-spacing: -.0
 .work-top .eyebrow { margin-bottom: 1.2rem; }
 .work-top .text-link { margin-bottom: .3rem; }
 .paper-list { border-top: 1px solid var(--ink); }
+.paper-row[hidden] { display: none; }
 .paper-row { display: grid; grid-template-columns: 90px 1fr 42px; gap: 1.5rem; align-items: start; padding: 1.7rem .25rem 1.85rem; border-bottom: 1px solid var(--line); }
 .paper-year { padding-top: .18rem; color: var(--accent); font: .75rem var(--mono); }
 .paper-type { margin-bottom: .45rem; color: var(--muted); font: .65rem/1.6 var(--mono); letter-spacing: .01em; }
