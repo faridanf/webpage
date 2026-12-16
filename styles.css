@@ -31,6 +31,13 @@ nav a, .text-link, .social-links a, .back-top { font: 500 .82rem var(--mono); te
 nav a { color: var(--muted); transition: color .2s ease; }
 nav a:hover, .text-link:hover, .social-links a:hover, .back-top:hover { color: var(--accent); }
 nav .nav-scholar { color: var(--ink); }
+
+.nav-icons { display: inline-flex; gap: .45rem; align-items: center; }
+.icon-link { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: rgba(255, 254, 250, .55); transition: border-color .18s ease, color .18s ease, transform .18s ease; }
+.icon-link:hover, .icon-link:focus-visible { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+.icon-link svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+.portrait-toolbar { gap: .65rem; align-items: center; }
+.social-links { display: flex; gap: .65rem; flex-wrap: wrap; align-items: center; }
 .section-wrap { width: min(1320px, calc(100% - 9vw)); margin: 0 auto; }
 .hero { min-height: min(770px, calc(100vh - 88px)); display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; position: relative; padding-top: 5rem; padding-bottom: 7rem; }
 .hero-copy { z-index: 1; max-width: 650px; padding-bottom: 1.5rem; }
@@ -223,10 +230,24 @@ body { background: #f1f0ed; }
   color: #fff;
 }
 .site-header .wordmark, .site-header nav a, .site-header nav .nav-scholar { color: #fff; }
+
+.nav-icons { display: inline-flex; gap: .45rem; align-items: center; }
+.icon-link { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: rgba(255, 254, 250, .55); transition: border-color .18s ease, color .18s ease, transform .18s ease; }
+.icon-link:hover, .icon-link:focus-visible { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+.icon-link svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+.portrait-toolbar { gap: .65rem; align-items: center; }
+.social-links { display: flex; gap: .65rem; flex-wrap: wrap; align-items: center; }
 .site-header .mark { border-color: rgba(255,255,255,.76); }
 .site-header nav a { opacity: .88; }
 .site-header nav a:hover { opacity: 1; color: #fff; text-decoration: underline; text-underline-offset: .35em; }
 .site-header nav .nav-scholar { opacity: 1; }
+
+.nav-icons { display: inline-flex; gap: .45rem; align-items: center; }
+.icon-link { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: rgba(255, 254, 250, .55); transition: border-color .18s ease, color .18s ease, transform .18s ease; }
+.icon-link:hover, .icon-link:focus-visible { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+.icon-link svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+.portrait-toolbar { gap: .65rem; align-items: center; }
+.social-links { display: flex; gap: .65rem; flex-wrap: wrap; align-items: center; }
 .hero {
   width: 100%;
   max-width: none;
