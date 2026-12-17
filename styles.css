@@ -589,3 +589,36 @@ body:not(.publication-page):not(.news-page) .contact { margin-bottom: 1.15rem; }
   .publication-tools { grid-template-columns: 1fr; gap: 1rem; }
   .paper-count { grid-column: auto; text-align: left; }
 }
+
+
+/* Search results surface matched papers as full, ranked bibliography entries. */
+.search-results-panel {
+  margin-top: 1rem;
+  padding: clamp(1rem, 2.2vw, 1.5rem);
+  border: 1px solid rgba(40, 98, 213, .18);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #f4f7ff, #fff 58%);
+}
+.search-results-panel[hidden], #paper-list[hidden] { display: none !important; }
+.search-results-heading {
+  margin: 0 0 .45rem;
+  color: var(--ink);
+  font: 660 clamp(1.05rem, 2vw, 1.35rem)/1.35 var(--sans);
+  letter-spacing: -.025em;
+}
+.search-results-panel .paper-list { margin-top: .65rem; }
+.selected-intro {
+  max-width: 44rem;
+  margin: .8rem 0 0;
+  color: var(--muted);
+  font-size: .92rem;
+  line-height: 1.7;
+}
+.selected-paper-list .paper-row { padding-top: 1.35rem; padding-bottom: 1.35rem; }
+.selected-paper-list .paper-type { max-width: 62rem; line-height: 1.55; }
+.selected-paper-list .paper-links { margin-top: .7rem; font-size: .76rem; }
+.selected-paper-list .paper-links a { font-weight: 650; }
+@media (max-width: 700px) {
+  .selected-intro { font-size: .88rem; }
+  .selected-paper-list .paper-row { gap: .75rem; }
+}
